@@ -130,3 +130,10 @@
     ├── noguchi/                          # 6位：イサム・ノグチ
     └── kuramata/                         # 7位：倉俣 史朗
 ```
+
+## モデリング
+Google Workspace Gemini Agent で作成しています。
+prompt="次の専門デザイナーをそれぞれにサブエージェント化し、Japandi Mid Centuryの３ｄ建物モデルを企画コンペしてください。最後に審査員により、グッドデザイン順に上からならべてください。サブエージェント：フランクロイドライト・イサムノグチ・長大作・柳宗理・丹下健三・剣持勇・倉俣史朗"
+
+次のURLでThree.js 形式で閲覧することが可能です。
+https://yuyaforest.github.io/legend-japandi-3d/japandi_3d_competition_gallery.html
