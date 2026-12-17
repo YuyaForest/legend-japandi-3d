@@ -1,0 +1,130 @@
+# Material Library for The Woven Pavilion (Isamu Kenmochi Inspired)
+
+newmtl mat_garden_soil
+Ka 0.1200 0.1300 0.1000
+Kd 0.4200 0.4400 0.3600
+Ks 0.0400 0.0400 0.0400
+Ns 10.0
+d 1.000
+illum 2
+
+newmtl mat_oya_stone
+Ka 0.1800 0.1700 0.1500
+Kd 0.6400 0.6100 0.5500
+Ks 0.0800 0.0800 0.0800
+Ns 18.0
+d 1.000
+illum 2
+
+newmtl mat_warm_plaster
+Ka 0.2500 0.2400 0.2200
+Kd 0.9100 0.8800 0.8200
+Ks 0.0500 0.0500 0.0500
+Ns 12.0
+d 1.000
+illum 2
+
+newmtl mat_hinoki_timber
+Ka 0.2000 0.1500 0.1000
+Kd 0.7600 0.6000 0.4100
+Ks 0.1400 0.1200 0.0900
+Ns 32.0
+d 1.000
+illum 2
+
+newmtl mat_cedar_soffit
+Ka 0.1800 0.1200 0.0800
+Kd 0.6700 0.4700 0.2900
+Ks 0.1200 0.1000 0.0700
+Ns 28.0
+d 1.000
+illum 2
+
+newmtl mat_rattan_weave
+Ka 0.2200 0.1700 0.1000
+Kd 0.7900 0.6300 0.3900
+Ks 0.1800 0.1500 0.1000
+Ns 36.0
+d 1.000
+illum 2
+
+newmtl mat_teak_deck
+Ka 0.1500 0.1000 0.0700
+Kd 0.5600 0.3900 0.2500
+Ks 0.1500 0.1200 0.0900
+Ns 30.0
+d 1.000
+illum 2
+
+newmtl mat_urushi_dark
+Ka 0.0500 0.0300 0.0300
+Kd 0.1800 0.1200 0.1000
+Ks 0.4500 0.3800 0.3400
+Ns 96.0
+d 1.000
+illum 2
+
+newmtl mat_roof_bronze
+Ka 0.0800 0.0700 0.0600
+Kd 0.2700 0.2400 0.2100
+Ks 0.2500 0.2200 0.2000
+Ns 54.0
+d 1.000
+illum 2
+
+newmtl mat_glass
+Ka 0.1500 0.1800 0.1900
+Kd 0.7200 0.8200 0.8400
+Ks 0.8500 0.9000 0.9200
+Ns 140.0
+d 0.420
+illum 4
+
+newmtl mat_washi_glow
+Ka 0.4500 0.3800 0.2500
+Kd 0.9700 0.9300 0.8000
+Ks 0.0800 0.0800 0.0600
+Ns 15.0
+d 1.000
+illum 2
+
+newmtl mat_water_basin
+Ka 0.0800 0.1200 0.1300
+Kd 0.2400 0.3600 0.3800
+Ks 0.8800 0.9200 0.9400
+Ns 160.0
+d 0.820
+illum 4
+
+newmtl mat_fabric_hygge
+Ka 0.2200 0.2100 0.1800
+Kd 0.8300 0.8000 0.7200
+Ks 0.0400 0.0400 0.0400
+Ns 8.0
+d 1.000
+illum 2
+
+newmtl mat_foliage_maple
+Ka 0.1000 0.1400 0.0800
+Kd 0.3500 0.4800 0.2800
+Ks 0.0600 0.0800 0.0500
+Ns 12.0
+d 1.000
+illum 2
+
+newmtl mat_foliage_autumn
+Ka 0.1800 0.0900 0.0500
+Kd 0.6800 0.3400 0.2000
+Ks 0.0600 0.0500 0.0400
+Ns 12.0
+d 1.000
+illum 2
+
+newmtl mat_tree_bark
+Ka 0.0900 0.0700 0.0600
+Kd 0.3300 0.2600 0.2100
+Ks 0.0500 0.0400 0.0400
+Ns 10.0
+d 1.000
+illum 2
+

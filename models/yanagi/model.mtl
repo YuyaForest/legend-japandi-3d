@@ -1,0 +1,85 @@
+# Material Library for Twin-Wing Mingei House (Sori Yanagi)
+
+newmtl mat_molded_wood_shell
+Ka 0.22 0.16 0.10
+Kd 0.62 0.46 0.30
+Ks 0.18 0.14 0.10
+Ns 42.0
+d 1.0
+
+newmtl mat_solid_oak
+Ka 0.25 0.19 0.13
+Kd 0.70 0.55 0.38
+Ks 0.14 0.12 0.09
+Ns 30.0
+d 1.0
+
+newmtl mat_dark_walnut_mullion
+Ka 0.10 0.07 0.05
+Kd 0.28 0.20 0.14
+Ks 0.16 0.13 0.10
+Ns 38.0
+d 1.0
+
+newmtl mat_white_plaster
+Ka 0.32 0.31 0.29
+Kd 0.91 0.89 0.85
+Ks 0.05 0.05 0.05
+Ns 12.0
+d 1.0
+
+newmtl mat_curved_concrete
+Ka 0.24 0.24 0.23
+Kd 0.68 0.67 0.64
+Ks 0.08 0.08 0.08
+Ns 18.0
+d 1.0
+
+newmtl mat_brushed_brass
+Ka 0.28 0.22 0.10
+Kd 0.78 0.63 0.30
+Ks 0.72 0.62 0.35
+Ns 110.0
+d 1.0
+
+newmtl mat_architectural_glass
+Ka 0.12 0.18 0.20
+Kd 0.42 0.56 0.60
+Ks 0.85 0.90 0.92
+Ns 180.0
+d 0.38
+
+newmtl mat_terrace_cedar
+Ka 0.20 0.15 0.10
+Kd 0.56 0.43 0.29
+Ks 0.10 0.09 0.07
+Ns 20.0
+d 1.0
+
+newmtl mat_garden_gravel
+Ka 0.26 0.26 0.25
+Kd 0.74 0.73 0.70
+Ks 0.04 0.04 0.04
+Ns 8.0
+d 1.0
+
+newmtl mat_moss_earth
+Ka 0.14 0.19 0.11
+Kd 0.36 0.46 0.27
+Ks 0.03 0.03 0.03
+Ns 6.0
+d 1.0
+
+newmtl mat_stepping_stone
+Ka 0.18 0.18 0.18
+Kd 0.48 0.49 0.48
+Ks 0.06 0.06 0.06
+Ns 14.0
+d 1.0
+
+newmtl mat_foliage_maple
+Ka 0.14 0.22 0.12
+Kd 0.34 0.50 0.28
+Ks 0.06 0.08 0.05
+Ns 12.0
+d 1.0

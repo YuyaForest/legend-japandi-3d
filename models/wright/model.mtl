@@ -1,0 +1,170 @@
+# Material Library for Horizon Grove (Suihei-no-Mori)
+
+newmtl mat_site_earth
+Ka 0.180 0.170 0.150
+Kd 0.360 0.340 0.300
+Ks 0.040 0.040 0.040
+Ns 10.0
+d 1.00
+illum 2
+
+newmtl mat_moss_garden
+Ka 0.120 0.180 0.100
+Kd 0.280 0.400 0.220
+Ks 0.050 0.050 0.050
+Ns 12.0
+d 1.00
+illum 2
+
+newmtl mat_gravel_path
+Ka 0.320 0.310 0.290
+Kd 0.640 0.620 0.580
+Ks 0.060 0.060 0.060
+Ns 15.0
+d 1.00
+illum 2
+
+newmtl mat_oya_stone
+Ka 0.280 0.260 0.220
+Kd 0.620 0.580 0.510
+Ks 0.080 0.080 0.070
+Ns 18.0
+d 1.00
+illum 2
+
+newmtl mat_oya_stone_dark
+Ka 0.220 0.200 0.170
+Kd 0.480 0.450 0.390
+Ks 0.080 0.080 0.070
+Ns 20.0
+d 1.00
+illum 2
+
+newmtl mat_concrete_base
+Ka 0.260 0.260 0.250
+Kd 0.540 0.530 0.510
+Ks 0.100 0.100 0.100
+Ns 25.0
+d 1.00
+illum 2
+
+newmtl mat_shikkui_plaster
+Ka 0.440 0.420 0.390
+Kd 0.910 0.890 0.840
+Ks 0.060 0.060 0.060
+Ns 14.0
+d 1.00
+illum 2
+
+newmtl mat_hinoki_wood
+Ka 0.340 0.250 0.160
+Kd 0.760 0.600 0.410
+Ks 0.160 0.140 0.100
+Ns 40.0
+d 1.00
+illum 2
+
+newmtl mat_oak_deck
+Ka 0.280 0.200 0.120
+Kd 0.640 0.480 0.310
+Ks 0.150 0.120 0.090
+Ns 35.0
+d 1.00
+illum 2
+
+newmtl mat_teak_louver
+Ka 0.220 0.140 0.080
+Kd 0.490 0.320 0.180
+Ks 0.200 0.160 0.120
+Ns 50.0
+d 1.00
+illum 2
+
+newmtl mat_dark_bronze
+Ka 0.080 0.070 0.060
+Kd 0.180 0.160 0.140
+Ks 0.450 0.400 0.340
+Ns 95.0
+d 1.00
+illum 2
+
+newmtl mat_roof_slate
+Ka 0.110 0.110 0.110
+Kd 0.240 0.240 0.230
+Ks 0.220 0.220 0.220
+Ns 60.0
+d 1.00
+illum 2
+
+newmtl mat_glass_clear
+Ka 0.100 0.160 0.180
+Kd 0.550 0.720 0.780
+Ks 0.850 0.900 0.950
+Ns 140.0
+d 0.35
+illum 4
+
+newmtl mat_washi_shoji
+Ka 0.450 0.420 0.360
+Kd 0.950 0.920 0.830
+Ks 0.100 0.100 0.080
+Ns 16.0
+d 0.82
+illum 4
+
+newmtl mat_water_pool
+Ka 0.060 0.120 0.140
+Kd 0.140 0.280 0.320
+Ks 0.800 0.850 0.900
+Ns 180.0
+d 0.78
+illum 4
+
+newmtl mat_hearth_ember
+Ka 0.850 0.350 0.080
+Kd 0.980 0.480 0.120
+Ks 0.300 0.200 0.100
+Ns 30.0
+d 1.00
+illum 2
+
+newmtl mat_linen_fabric
+Ka 0.380 0.360 0.320
+Kd 0.820 0.780 0.710
+Ks 0.040 0.040 0.040
+Ns 8.0
+d 1.00
+illum 2
+
+newmtl mat_tree_bark
+Ka 0.140 0.100 0.070
+Kd 0.300 0.220 0.160
+Ks 0.050 0.050 0.050
+Ns 10.0
+d 1.00
+illum 2
+
+newmtl mat_foliage_green
+Ka 0.100 0.180 0.090
+Kd 0.240 0.420 0.200
+Ks 0.060 0.080 0.050
+Ns 14.0
+d 1.00
+illum 2
+
+newmtl mat_foliage_maple
+Ka 0.280 0.100 0.060
+Kd 0.620 0.220 0.130
+Ks 0.060 0.050 0.040
+Ns 14.0
+d 1.00
+illum 2
+
+newmtl mat_lantern_glow
+Ka 0.950 0.780 0.450
+Kd 1.000 0.880 0.600
+Ks 0.200 0.200 0.150
+Ns 25.0
+d 1.00
+illum 2
+

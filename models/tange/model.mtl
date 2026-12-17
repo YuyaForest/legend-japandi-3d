@@ -1,0 +1,122 @@
+# Materials for SORA NO NUKI (宙の貫)
+# Japandi Mid-Century Residence & Atelier (Kenzo Tange Persona)
+
+newmtl concrete_boardformed
+Ka 0.22 0.22 0.21
+Kd 0.68 0.67 0.64
+Ks 0.08 0.08 0.08
+Ns 18.0
+d 1.0
+illum 2
+
+newmtl concrete_dark_base
+Ka 0.14 0.14 0.14
+Kd 0.42 0.41 0.40
+Ks 0.08 0.08 0.08
+Ns 20.0
+d 1.0
+illum 2
+
+newmtl timber_nordic_oak
+Ka 0.25 0.18 0.12
+Kd 0.72 0.56 0.39
+Ks 0.12 0.10 0.08
+Ns 28.0
+d 1.0
+illum 2
+
+newmtl timber_cedar_dark
+Ka 0.16 0.10 0.07
+Kd 0.45 0.30 0.19
+Ks 0.10 0.08 0.06
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl roof_zinc_charcoal
+Ka 0.08 0.09 0.10
+Kd 0.20 0.22 0.24
+Ks 0.30 0.32 0.35
+Ns 65.0
+d 1.0
+illum 2
+
+newmtl shoji_washi
+Ka 0.45 0.42 0.36
+Kd 0.94 0.91 0.84
+Ks 0.05 0.05 0.05
+Ns 10.0
+d 0.92
+illum 2
+
+newmtl glass_clear
+Ka 0.10 0.14 0.16
+Kd 0.55 0.68 0.74
+Ks 0.85 0.90 0.95
+Ns 120.0
+d 0.38
+illum 2
+
+newmtl metal_bronze_frame
+Ka 0.07 0.06 0.05
+Kd 0.18 0.16 0.14
+Ks 0.45 0.40 0.35
+Ns 80.0
+d 1.0
+illum 2
+
+newmtl plaster_warm_white
+Ka 0.35 0.34 0.32
+Kd 0.90 0.88 0.84
+Ks 0.04 0.04 0.04
+Ns 12.0
+d 1.0
+illum 2
+
+newmtl gravel_karesansui
+Ka 0.25 0.25 0.24
+Kd 0.76 0.75 0.72
+Ks 0.03 0.03 0.03
+Ns 8.0
+d 1.0
+illum 2
+
+newmtl stone_basalt
+Ka 0.10 0.10 0.11
+Kd 0.28 0.29 0.30
+Ks 0.12 0.12 0.12
+Ns 25.0
+d 1.0
+illum 2
+
+newmtl water_basin
+Ka 0.08 0.14 0.16
+Kd 0.18 0.32 0.36
+Ks 0.90 0.95 0.98
+Ns 140.0
+d 0.82
+illum 2
+
+newmtl foliage_moss_green
+Ka 0.10 0.16 0.09
+Kd 0.28 0.42 0.24
+Ks 0.05 0.05 0.05
+Ns 10.0
+d 1.0
+illum 2
+
+newmtl foliage_maple_autumn
+Ka 0.22 0.11 0.07
+Kd 0.58 0.28 0.16
+Ks 0.05 0.05 0.05
+Ns 10.0
+d 1.0
+illum 2
+
+newmtl fabric_linen_warm
+Ka 0.30 0.28 0.25
+Kd 0.82 0.78 0.71
+Ks 0.03 0.03 0.03
+Ns 8.0
+d 1.0
+illum 2

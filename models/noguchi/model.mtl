@@ -1,0 +1,107 @@
+# Materials for Isamu Noguchi x Japandi Mid-Century Residence
+# Earth Carved, Vessel of Light — The Basalt & Akari Residence
+
+newmtl mat_earth_gravel
+Ka 0.18 0.17 0.16
+Kd 0.68 0.65 0.60
+Ks 0.04 0.04 0.04
+Ns 12.0
+d 1.0
+illum 2
+
+newmtl mat_basalt_rough
+Ka 0.08 0.08 0.09
+Kd 0.20 0.21 0.22
+Ks 0.08 0.08 0.09
+Ns 18.0
+d 1.0
+illum 2
+
+newmtl mat_basalt_carved
+Ka 0.06 0.06 0.07
+Kd 0.15 0.16 0.17
+Ks 0.22 0.22 0.24
+Ns 45.0
+d 1.0
+illum 2
+
+newmtl mat_granite_pale
+Ka 0.20 0.20 0.19
+Kd 0.62 0.61 0.58
+Ks 0.12 0.12 0.12
+Ns 28.0
+d 1.0
+illum 2
+
+newmtl mat_moss_earth
+Ka 0.10 0.14 0.08
+Kd 0.28 0.39 0.22
+Ks 0.03 0.04 0.03
+Ns 8.0
+d 1.0
+illum 2
+
+newmtl mat_water_dark
+Ka 0.04 0.07 0.08
+Kd 0.10 0.17 0.20
+Ks 0.75 0.78 0.80
+Ns 180.0
+d 0.88
+illum 2
+
+newmtl mat_oak_warm
+Ka 0.22 0.17 0.12
+Kd 0.64 0.50 0.35
+Ks 0.12 0.10 0.08
+Ns 32.0
+d 1.0
+illum 2
+
+newmtl mat_hinoki_wood
+Ka 0.26 0.21 0.15
+Kd 0.76 0.64 0.47
+Ks 0.10 0.09 0.07
+Ns 26.0
+d 1.0
+illum 2
+
+newmtl mat_plaster_warm
+Ka 0.28 0.27 0.25
+Kd 0.86 0.83 0.77
+Ks 0.05 0.05 0.05
+Ns 14.0
+d 1.0
+illum 2
+
+newmtl mat_roof_plaster
+Ka 0.26 0.25 0.24
+Kd 0.82 0.80 0.75
+Ks 0.07 0.07 0.07
+Ns 20.0
+d 1.0
+illum 2
+
+newmtl mat_steel_black
+Ka 0.05 0.05 0.05
+Kd 0.11 0.11 0.12
+Ks 0.45 0.45 0.48
+Ns 85.0
+d 1.0
+illum 2
+
+newmtl mat_glass_clear
+Ka 0.10 0.14 0.16
+Kd 0.55 0.68 0.72
+Ks 0.85 0.90 0.95
+Ns 220.0
+d 0.32
+illum 2
+
+newmtl mat_washi_glow
+Ka 0.45 0.38 0.26
+Kd 0.96 0.90 0.76
+Ks 0.10 0.08 0.05
+Ke 0.65 0.50 0.28
+Ns 16.0
+d 0.92
+illum 2
